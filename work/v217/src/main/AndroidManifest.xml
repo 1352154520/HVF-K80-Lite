@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <permission android:name="io.github.usama6878786.hypervolumefine.permission.CONFIG" android:protectionLevel="signature"/>
+    <uses-permission android:name="io.github.usama6878786.hypervolumefine.permission.CONFIG"/>
+    <application android:allowBackup="false" android:hasCode="true" android:icon="@drawable/vf_launcher" android:label="音量细调" android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <activity android:exported="true" android:label="音量细调" android:name=".SettingsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+
+

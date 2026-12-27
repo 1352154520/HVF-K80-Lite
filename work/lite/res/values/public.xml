@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="bool" name="vf_light_system_bars" id="0x7f010000" />
+    <public type="color" name="vf_error_container" id="0x7f020000" />
+    <public type="color" name="vf_on_error_container" id="0x7f020001" />
+    <public type="color" name="vf_on_primary" id="0x7f020002" />
+    <public type="color" name="vf_on_primary_container" id="0x7f020003" />
+    <public type="color" name="vf_on_secondary_container" id="0x7f020004" />
+    <public type="color" name="vf_on_surface" id="0x7f020005" />
+    <public type="color" name="vf_on_surface_variant" id="0x7f020006" />
+    <public type="color" name="vf_outline" id="0x7f020007" />
+    <public type="color" name="vf_outline_variant" id="0x7f020008" />
+    <public type="color" name="vf_primary" id="0x7f020009" />
+    <public type="color" name="vf_primary_container" id="0x7f02000a" />
+    <public type="color" name="vf_ripple" id="0x7f02000b" />
+    <public type="color" name="vf_secondary_container" id="0x7f02000c" />
+    <public type="color" name="vf_surface" id="0x7f02000d" />
+    <public type="color" name="vf_surface_container" id="0x7f02000e" />
+    <public type="color" name="vf_surface_container_high" id="0x7f02000f" />
+    <public type="color" name="vf_surface_container_highest" id="0x7f020010" />
+    <public type="color" name="vf_switch_thumb_off" id="0x7f020011" />
+    <public type="color" name="vf_switch_track_off" id="0x7f020012" />
+    <public type="drawable" name="vf_banner" id="0x7f030000" />
+    <public type="drawable" name="vf_button" id="0x7f030001" />
+    <public type="drawable" name="vf_button_tonal" id="0x7f030002" />
+    <public type="drawable" name="vf_card" id="0x7f030003" />
+    <public type="drawable" name="vf_chip" id="0x7f030004" />
+    <public type="drawable" name="vf_ic_tune" id="0x7f030005" />
+    <public type="drawable" name="vf_icon_bg" id="0x7f030006" />
+    <public type="drawable" name="vf_launcher" id="0x7f030007" />
+    <public type="drawable" name="vf_slider_thumb" id="0x7f030008" />
+    <public type="drawable" name="vf_slider_track" id="0x7f030009" />
+    <public type="drawable" name="vf_step_button" id="0x7f03000a" />
+    <public type="style" name="VfTheme" id="0x7f040000" />
+</resources>

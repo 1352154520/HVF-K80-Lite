@@ -1,0 +1,15 @@
+version: 2.12.1
+apkFileName: HyperVolumeFine.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 28
+  targetSdkVersion: 36
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 50
+  versionName: 2.12.3-test
+doNotCompress:
+- arsc
